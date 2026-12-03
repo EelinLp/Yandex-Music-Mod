@@ -1,6 +1,6 @@
 # Яндекс Музыка Мод
 
-**Актуальная версия 1.6.0** для Windows x64 на базе клиента Яндекс Музыки 5.123.4.
+**Актуальная версия 1.7.0** для Windows x64 на базе клиента Яндекс Музыки 5.130.1.
 
 [Скачать установщик и portable-версию](https://github.com/EelinLp/Yandex-Music-Mod/releases/latest)
 
@@ -28,6 +28,7 @@
 
 ## Оформление
 
-![Выбор фона в меню оформления мода 1.6.0](screenshots/appearance-1.6.png)
+![Выбор фона в меню оформления мода 1.7.0](screenshots/appearance-1.7.png)
 
-Исходники и скрипты сборки лежат в архиве `YandexMusicMod-Source-1.6.0.zip` в [релизе 1.6.0](https://github.com/EelinLp/Yandex-Music-Mod/releases/tag/v1.6.0).
+Исходники и скрипты сборки лежат в архиве `YandexMusicMod-Source-1.7.0.zip` в [релизе 1.7.0](https://github.com/EelinLp/Yandex-Music-Mod/releases/tag/v1.7.0).
+
